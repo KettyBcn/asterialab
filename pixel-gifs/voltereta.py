@@ -217,7 +217,7 @@ for i in range(NUM_FRAMES):
     frames.append(f)
     # pausa comica: mantener el squash en el rebote central
     if abs(u - 0.475) < 1.0 / half / 2:
-        frames.extend([f] * 3)
+        frames.extend([f])
 
 frames[0].save(OUTPUT,
                save_all=True, append_images=frames[1:],
